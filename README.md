@@ -7,14 +7,14 @@
 
 <!-- ANIMATED TERMINAL TYPING -->
 <p align="center">
-  <a href="https://github.com/official-jahid">
+  <a href="https://github.com/0x73796e746178">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3200&pause=1000&color=DC143C&center=true&vCenter=true&width=800&height=45&lines=%5B0xSYNTAX%5D+Attaching+to+process+memory...;Game+Internals+%7C+Memory+Hooking+%7C+Binary+Analysis;Open-Source+Malware+Testing+%26+Offensive+Tooling;System+tumhara+hoga%2C+par+rules+humare+SYNTAX+se+chalte+hain." alt="Typing SVG" />
   </a>
 </p>
 
 <!-- STATUS & METRIC BADGES -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=official-jahid&label=TARGETS+SCANNED&color=b91c1c&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=0x73796e746178&label=TARGETS+SCANNED&color=b91c1c&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/badge/STATUS-INJECTED-dc143c?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="Status" />
   <img src="https://img.shields.io/badge/ARCH-x64%20%2F%20ARM64-141414?style=for-the-badge&logo=intel&logoColor=dc143c" alt="Arch" />
   <img src="https://img.shields.io/badge/FOCUS-LOW--LEVEL%20%26%20RE-141414?style=for-the-badge&logo=hackthebox&logoColor=dc143c" alt="Focus" />
@@ -34,7 +34,7 @@
 
 struct Operator {
     const char* alias       = "The SYNTAX";
-    const char* handle      = "@official-jahid";
+    const char* handle      = "@0x73796e746178";
     const char* motto       = "Tum sirf screen dekhte ho, hum memory ke andar ka sach padhte hain.";
     const char* environment = "Windows Internals (User/Kernel) & Android/Emulator (ADB/IL2CPP)";
 
