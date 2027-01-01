@@ -1,104 +1,50 @@
+<!-- ========================================================= -->
+<!--                    SYNTAX // HEADER                       -->
+<!-- ========================================================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=gradient&customColorList=6,11,20,29&text=JAHID%20DEVELOPER&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=35" alt="Jahid Developer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:660000,100:dc143c&height=220&section=header&text=SYNTAX&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=0x00%20%7C%20GAME%20INTERNALS%20%7C%20REVERSE%20ENGINEERING%20%7C%20MALWARE%20RESEARCH&descAlignY=63&descSize=13&descColor=e5e5e5" width="100%" />
 </p>
 
+<!-- ANIMATED TERMINAL TYPING -->
 <p align="center">
   <a href="https://github.com/official-jahid">
-    <img src="https://komarev.com/ghpvc/?username=official-jahid&label=Profile%20views&color=00FFFF&style=flat-square" alt="profile views" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3200&pause=1000&color=DC143C&center=true&vCenter=true&width=800&height=45&lines=%5B0xSYNTAX%5D+Attaching+to+process+memory...;Game+Internals+%7C+Memory+Hooking+%7C+Binary+Analysis;Open-Source+Malware+Testing+%26+Offensive+Tooling;System+tumhara+hoga%2C+par+rules+humare+SYNTAX+se+chalte+hain." alt="Typing SVG" />
   </a>
 </p>
 
+<!-- STATUS & METRIC BADGES -->
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/215768208-3bf3dda8-eeea-40ee-a58b-f5ac529685bf.gif" alt="banner" width="100%" />
+  <img src="https://komarev.com/ghpvc/?username=official-jahid&label=TARGETS+SCANNED&color=b91c1c&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/STATUS-INJECTED-dc143c?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="Status" />
+  <img src="https://img.shields.io/badge/ARCH-x64%20%2F%20ARM64-141414?style=for-the-badge&logo=intel&logoColor=dc143c" alt="Arch" />
+  <img src="https://img.shields.io/badge/FOCUS-LOW--LEVEL%20%26%20RE-141414?style=for-the-badge&logo=hackthebox&logoColor=dc143c" alt="Focus" />
 </p>
 
-# 👋 Hi, I'm Jahid (official-jahid)
+<br/>
 
-I'm a software developer and researcher building automation, Windows tooling, and agent skills. I work across Python, PowerShell, JavaScript, and low-level C/C++ to deliver tooling, analysis, and reusable developer patterns.
+<!-- ========================================================= -->
+<!--                  0x01 // IDENTITY DUMP                    -->
+<!-- ========================================================= -->
+<h2 align="center"><code>[ 0x01 ] // SYSTEM_IDENTITY</code></h2>
 
----
+```cpp
+// syntax_profile.hpp — Read-Only Memory Dump
+#pragma once
+#include <internals.h>
 
-## 🔭 What I build
-- 🎮 REGIX Studio — Advanced gaming tooling & panel (AimbotAI, memory utilities, web UI)
-- 🧠 Agent Skills — Reusable skill templates & guides across multiple languages
-- 🛠️ Windows automation & tweaks — PowerShell scripts, optimization configs
-- 🔍 Binary research — Analysis and sandboxed reporting for suspicious samples
-- ⚙️ Small utilities — Injectors, helpers, and experiment code
+struct Operator {
+    const char* alias       = "The SYNTAX";
+    const char* handle      = "@official-jahid";
+    const char* motto       = "Tum sirf screen dekhte ho, hum memory ke andar ka sach padhte hain.";
+    const char* environment = "Windows Internals (User/Kernel) & Android/Emulator (ADB/IL2CPP)";
 
----
+    const char* core_ops[4] = {
+        "Game Internals, Memory Manipulation & Overlay Engineering",
+        "Static & Dynamic Reverse Engineering (AOB / Offsets / Binaries)",
+        "Malware Analysis, Behavioral Testing & Sandbox Tooling",
+        "Anti-Cheat Research, Hooking Frameworks & Detection Analysis"
+    };
 
-## 🧰 Tech stack & tools
-Below is a categorized snapshot of the stacks and tools I use, with short notes on how I apply them in projects.
-
-### Languages
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="28" height="28" style="margin:6px"/> <strong>Python</strong> — automation, Flask apps, memory tooling, PyInstaller builds<br/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="28" height="28" style="margin:6px"/> <strong>JavaScript / TypeScript</strong> — tooling, small web UIs, Node.js scripts<br/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="28" height="28" style="margin:6px"/> <strong>C</strong> — low-level research, memory & binary analysis helpers<br/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="28" height="28" style="margin:6px"/> <strong>C++</strong> — systems code, Windows API interactions
-</p>
-
-### Frameworks & runtimes
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="28" height="28" style="margin:6px"/> <strong>Node.js</strong> — small CLIs and skill publishing tools<br/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="28" height="28" style="margin:6px"/> <strong>React</strong> — front-end components for dashboards and demos (when needed)<br/>
-  <img src="https://img.shields.io/badge/Flask-/%20-5a25ff" alt="Flask" style="margin-left:6px;"/> <strong>Flask</strong> — web panel back-ends (REGIX Studio)
-</p>
-
-### Systems & automation
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" alt="PowerShell" width="28" height="28" style="margin:6px"/> <strong>PowerShell</strong> — Windows automation, registry tweaks, optimization scripts<br/>
-  <img src="https://www.vectorlogo.zone/logos/windows/windows-icon.svg" alt="Windows" width="28" height="28" style="margin:6px"/> <strong>Windows internals</strong> — process/memory ops, registry, services, Defender config
-</p>
-
-### Storage, packaging & tooling
-<p align="center">
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="24" height="24" style="margin:6px"/> <strong>SQLite / files</strong> — lightweight storage for small panels and prototypes<br/>
-  <img src="https://img.icons8.com/ios-filled/50/000000/box-important.png" alt="PyInstaller" width="24" height="24" style="margin:6px"/> <strong>PyInstaller</strong> — building Windows executables (when needed)
-</p>
-
-### Developer & CI
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="28" height="28" style="margin:6px"/> <strong>Git / GitHub</strong> — source control, issues, releases<br/>
-  <img src="https://img.shields.io/badge/CI-GitHub%20Actions-blue" alt="GitHub Actions" style="margin-left:6px;"/> <strong>CI</strong> — lightweight pipelines for tests/builds
-</p>
-
-### Notable libraries & patterns
-- Flask (web panels), PyInstaller (packaging), PyMem / memory helpers (research).<br/>
-- In skills: Prisma, Express, discord.js patterns appear in agent guidance (see the skills repo for details).
-
----
-
-## ✨ Highlights & links
-- REGIX Studio (streamer-panel) — https://github.com/official-jahid/streamer-panel 🩸
-- Agent Skills (skills) — https://github.com/official-jahid/skills 🧩
-- Memory / Windows research — https://github.com/official-jahid/ff-bios-windows 🔬
-- PowerShell utilities — https://github.com/official-jahid/windows-tweaks & https://github.com/official-jahid/REGIX-Gaming-Optimization-Script ⚙️
-- Injector utilities — https://github.com/official-jahid/injector 🧰
-
----
-
-## 🧭 How I work
-- I prioritize reproducible tooling, clear READMEs, and small, focused repositories.
-- Research artifacts include sandbox analysis notes and indicators for safe handling.
-- I welcome responsible collaboration and defensive research conversations.
-
----
-
-## ⚠️ Responsible use
-These repos include low-level memory tools and binary analysis. They are for research and education. Do not run untrusted binaries or use tools to harm others or violate ToS.
-
----
-
-## 📫 Contact
-- Email: jahidekbalmallick@gmail.com
-- GitHub: https://github.com/official-jahid
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=official-jahid&theme=nightowl&radius=10" alt="activity graph" />
-</div>
-
-
----
-
-_Thanks for visiting — open an issue or reach out if you want to collaborate!_
+    bool rules_followed     = false;
+    bool open_source        = true;
+};
